@@ -9,15 +9,15 @@
 
 ## Datenbank
 
-ungetestete Version: Link\
+ungetestete Version: [Link](https://github.com/HAWK-SoSe21/CWWS/tree/master/DB)\
 getestete Version: Link
 
 ## PHP
 
-ungetestete Version: Link\
+ungetestete Version: [Link](https://github.com/HAWK-SoSe21/CWWS/tree/master/PHP)\
 getestete Version: Link
 
 ## HTML/CSS
 
-ungetestete Version: Link\
+ungetestete Version: [Link](https://github.com/HAWK-SoSe21/CWWS/tree/master/HTML)\
 getestete Version: Link
