@@ -17,7 +17,7 @@
 * Nick Heinemann
 * Max Recke
 * Daniel Weber
-* Tape Franck Vinne Gouane Bi
+* Tape Franck Vinny Gouane Bi
 
 ### PHP-Team
 * Elmostafa Hniziz
