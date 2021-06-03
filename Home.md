@@ -6,18 +6,3 @@
 <ins>TaskName:</ins> Bearbeiteter Task im Sprint\
 <ins>NameBearbeiter:</ins> Nameskürzel (z. B. Chiara Gruß "CG")\
 <ins>BeschreibungÄnderung:</ins> Kurze Beschreibung, was geändert/hinzugefügt/bearbeitet wurde
-
-## Datenbank
-
-ungetestete Version: [Link](https://github.com/HAWK-SoSe21/CWWS/tree/master/DB)\
-getestete Version: Link
-
-## PHP
-
-ungetestete Version: [Link](https://github.com/HAWK-SoSe21/CWWS/tree/master/PHP)\
-getestete Version: Link
-
-## HTML/CSS
-
-ungetestete Version: [Link](https://github.com/HAWK-SoSe21/CWWS/tree/master/HTML)\
-getestete Version: Link
